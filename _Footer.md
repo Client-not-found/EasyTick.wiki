@@ -1,0 +1,1 @@
+(c)-2022 [EasyTick](easytick.de) developed by [Client-not-found](https://github.com/Client-not-found/)
